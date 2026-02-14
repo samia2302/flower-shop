@@ -1,0 +1,245 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+.lato-bold {
+    font-family: "Lato", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+/* header */
+header,
+.delivery-section,
+.hot-deal {
+    background: rgba(229, 84, 115, 0.1);
+}
+
+.banner,
+.delivery-section {
+    display: flex;
+    max-width: 78rem;
+    margin: 0 auto;
+    align-items: center;
+    gap: 10rem;
+}
+
+.banner-title {
+    color: rgba(39, 39, 39, 1);
+    font-style: ExtraBold;
+    font-size: 3rem;
+    font-weight: 800;
+    letter-spacing: 0%;
+    text-align: left;
+    max-width: 44rem;
+}
+
+.banner-description {
+    color: rgba(39, 39, 39, 0.6);
+    font-style: Regular;
+    font-size: 1rem;
+    font-weight: 400;
+    letter-spacing: 0%;
+    text-align: left;
+    max-width: 38rem;
+}
+
+.shop-now {
+    border: none;
+    color: white;
+    border-radius: 8px;
+    background: rgba(229, 84, 115, 1);
+    padding: 0.9rem 1.2rem;
+    font-size: 1rem;
+}
+
+/* featured */
+.featured {
+    max-width: 78rem;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.featured-title {
+    color: rgba(39, 39, 39, 1);
+    font-style: ExtraBold;
+    font-size: 2rem;
+    font-weight: 800;
+    letter-spacing: 0%;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.featured-description {
+    color: rgba(39, 39, 39, 0.6);
+    font-style: Regular;
+    font-size: 1.1rem;
+    font-weight: 400;
+    letter-spacing: 0%;
+    text-align: center;
+    max-width: 36rem;
+    margin: auto;
+}
+
+.flower-tree {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 2.5rem;
+}
+
+.pink,
+.blue,
+.gray {
+    border-radius: 300px 300px 0px 0px;
+    height: 30rem;
+    width: 24rem;
+    display: flex;
+
+}
+
+.pink {
+    background: rgba(167, 33, 98, 0.15);
+    align-items: end;
+}
+
+.blue {
+    background: rgba(5, 151, 160, 0.15);
+    align-items: end;
+}
+
+.gray {
+    background: rgba(71, 125, 17, 0.15);
+}
+
+/* delivery-section */
+.delivery-section {
+    justify-content: space-evenly;
+    margin: 5rem auto;
+    padding: 2rem;
+    border-radius: 8px;
+}
+
+.fresh-flower {
+    color: rgba(39, 39, 39, 0.8);
+    font-family: Lato;
+    font-style: SemiBold;
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+.fresh {
+    text-align: center;
+}
+
+/* hot-deal */
+.sale {
+    justify-content: space-evenly;
+    text-align: center;
+}
+
+.sale-title {
+    color: rgba(39, 39, 39, 1);
+    font-style: ExtraBold;
+    font-size: 3rem;
+    font-weight: 800;
+    letter-spacing: 0%;
+}
+
+.sale-description {
+    color: rgba(39, 39, 39, 0.6);
+    font-style: Regular;
+    font-size: 1rem;
+    font-weight: 400;
+    letter-spacing: 0%;
+}
+
+/* instagram */
+.instagram {
+    max-width: 78rem;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin: 2.5rem auto;
+    gap: 1.5rem;
+}
+
+.box-flower{
+width: 18rem;
+height: 18rem; 
+}
+
+/* footer */
+.footer{
+    background-image: url("Rectangle\ 9.png");
+    padding: 1rem;
+}
+.latest-deal{
+    color: rgba(39, 39, 39, 1);
+font-style: ExtraBold;
+font-size: 2rem;
+font-weight: 800;
+letter-spacing: 0%;
+text-align: center;
+}
+.shopping{
+    color: rgba(39, 39, 39, 0.6);
+font-style: Regular;
+font-size: 1rem;
+font-weight: 400;
+letter-spacing: 0%;
+text-align: center;
+}
+input[type="text"]{
+    border: none;
+    padding: 0.9rem;
+    font-size: 1rem;
+}
+.subscribe{
+    text-align: center;
+    margin-top: 2rem;
+}
+
+
+
+
+/* media query */
+
+@media screen and (max-width:576px) {
+
+    /* header */
+    .banner {
+        flex-direction: column-reverse;
+        padding-top: 1rem;
+        gap: 1rem;
+    }
+
+    .banner-details,
+    .banner-title {
+        text-align: center;
+    }
+
+    .flower-tree {
+        flex-direction: column;
+    }
+
+    .flower-box {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* fresh flower */
+    .delivery-section {
+        flex-direction: column;
+        gap: 0;
+        padding: 2rem;
+        margin: 4rem;
+    }
+
+    .instagram{
+        grid-template-columns: repeat(1, 1fr);
+        
+    }
+    
+    /* footer */
+
+}
